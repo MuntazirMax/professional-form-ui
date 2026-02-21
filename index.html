@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filling Form | Job Application</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<main>
+    <form>
+        <h1>Personal Information</h1>
+
+        <div class="requirement">
+
+            <div class="country">
+                <p>Country</p>
+
+                <select id="count" name="country">
+                    <option value="">Select Country</option>
+                    <option>Pakistan</option>
+                    <option>India</option>
+                    <option>Sri Lanka</option>
+                    <option>Afghanistan</option>
+                    <option>Tajikistan</option>
+                    <option>Iran</option>
+                </select>
+
+            </div>
+
+            <div class="education">
+                <p>Education</p>
+                <input class="input"type="radio">
+                <label class="label">Graduition</label>
+                <input class="input"type="radio">
+                <label class="label">Master</label>
+                <input class="input" type="radio">
+                <label class="label">PHD</label>
+            </div>
+
+            <div class="gender">
+                <p>Gender</p>
+                <input class="input" type="radio">
+                <label class="label">Male</label>
+                <input class="input" type="radio">
+                <label class="label">Female</label>
+                <input class="input" type="radio">
+                <label class="label">Prefer not to say</label>
+            </div>
+
+            <div class="skills">
+                <p>Skills</p>
+                <input class="input" type="checkbox">
+                <label class="label">Python</label>
+                <input class="input" type="checkbox">
+                <label class="label">HTML</label>
+                <input class="input" type="checkbox">
+                <label class="label">C#</label>
+                <input class="input" type="checkbox">
+                <label class="label">Flutter</label>
+            </div>
+
+            <div class="personal">
+                <label>Name</label>
+                <input type="text" placeholder="Enter your name">
+                <label>Phone</label>
+                <input type="number" placeholder="0311-111-1111">
+                <label>Email</label>
+                <input type="email" placeholder="example@gmail.com">
+                <label>Date of Birth</label>
+                <input type="date">
+                <label id="range">Experience Level</label>
+                <input type="range">
+            </div>
+
+            <div class="btn"><button type="submit">SUBMIT</button></div>
+
+        </div>
+
+    </form>
+</main>
+
+</body>
+</html>
